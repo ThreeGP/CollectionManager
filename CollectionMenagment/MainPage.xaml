@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CollectionMenagment.MainPage"
+             Title="Moje kolekcje"
+             BackgroundColor="#F4F7FB">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Border Stroke="#D6DFEA" StrokeThickness="1" BackgroundColor="White" Padding="14">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Lista kolekcji" FontSize="24" FontAttributes="Bold" TextColor="#1E2A39" />
+                    <Label x:Name="DebugPathLabel" IsVisible="False" FontSize="12" TextColor="#6B7280" />
+                </VerticalStackLayout>
+            </Border>
+
+            <ListView x:Name="CollectionsListView" ItemTapped="OnCollectionTapped" BackgroundColor="White">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <Grid Padding="10">
+                                <Label Text="{Binding .}" TextColor="Black" FontSize="16" />
+                            </Grid>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+            <Button Text="Od&#347;wie&#380; list&#281;" Clicked="OnRefreshClicked" BackgroundColor="#2D6CDF" TextColor="Black" />
+            <Button Text="Utw&#243;rz now&#261; kolekcj&#281;" Clicked="OnCreateCollectionClicked" BackgroundColor="#2E8B57" TextColor="Black" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

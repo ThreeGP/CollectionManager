@@ -1,0 +1,9 @@
+id;Model;Rocznik
+1;Mercedes-Benz A-Class;20182;Mercedes-Benz A-Class;2016
+2;Mercedes-Benz A-Class;20182
+1;1;1
+1;1;1
+1;2;3
+2;2;2
+1;2;2
+1;2;3

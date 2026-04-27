@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CollectionMenagment.Views.AddCollectionPage"
+             Title="Nowa kolekcja"
+             BackgroundColor="#F4F7FB">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Border Stroke="#D6DFEA" StrokeThickness="1" BackgroundColor="White" Padding="14">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Nazwa kolekcji" FontAttributes="Bold" TextColor="Black" />
+                    <Entry x:Name="NameEntry" Placeholder="np. filmy" BackgroundColor="#F9FBFF" TextColor="Black" PlaceholderColor="#6B7280" />
+
+                    <Label Text="Kolumny (oddzielane przecinkiem)" FontAttributes="Bold" TextColor="Black" />
+                    <Entry x:Name="KeysEntry" Placeholder="np. nazwa, rok, cena, sprzedany" BackgroundColor="#F9FBFF" TextColor="Black" PlaceholderColor="#6B7280" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Button Text="Utw&#243;rz" Clicked="OnCreateClicked" BackgroundColor="#2E8B57" TextColor="Black" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

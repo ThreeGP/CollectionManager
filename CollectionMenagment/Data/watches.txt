@@ -1,0 +1,3 @@
+id;Brand;Model;Color;Material;Price
+1;Rolex;Submariner;Black;Stainless Steel;20000
+2;asdsad;asd;asd;asd;asd
